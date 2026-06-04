@@ -1,0 +1,4 @@
+streamlit>=1.32.0
+pycryptodome>=3.18.0
+customtkinter==5.2.2
+Pillow>=9.0.0
